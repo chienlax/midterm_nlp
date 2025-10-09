@@ -1,0 +1,20 @@
+# Core ML + NLP
+gensim==4.3.3
+numpy>=1.26.4
+pandas>=2.2.3
+scikit-learn>=1.5.2
+torch==2.8.0 --extra-index-url https://download.pytorch.org/whl/cu124
+tqdm>=4.67.0
+pyvi==0.1.1
+
+# Compatibility and tooling
+protobuf>=5.26.1
+filelock==3.16.1
+matplotlib<3.10
+jinja2>=3.1.4
+sympy>=1.13.0
+
+# Optional but recommended utilities for profiling / viz / data checks
+ydata-profiling==4.10.0
+ortools==9.10.4067
+safety==3.5.1

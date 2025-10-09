@@ -30,6 +30,9 @@ env/
 Thumbs.db
 
 # Dataset directories (large, not tracked)
+data/
+preprocessed_data/
+result/
 training_data/
 training_data_additional/
 validation_data/
