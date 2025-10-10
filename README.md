@@ -1,5 +1,14 @@
-Midterm NLP — Poetry Generator
+Midterm NLP — Song Generator
 ================================
+
+## Large Model Files
+
+The trained model checkpoint is too large for this repository. You can download it from the following link:
+
+[Download model.pth](https://drive.google.com/drive/folders/1iItlko0f7V3qlRq7hQoSpT6tRA5ZydvL?usp=sharing)
+
+
+
 
 This project trains a Vietnamese poetry generator with a Seq2Seq architecture that couples a bidirectional LSTM encoder, Bahdanau attention, and a decoder with weight tying. The entire pipeline—from data preparation through training and text generation—is orchestrated inside the notebook `text_generation_complete.ipynb`.
 
